@@ -11,11 +11,12 @@ Sviluppo app native, piattaforme web e backend dall'inizio alla fine, con l'AI i
 
 | Prodotto | Cosa fa | Stack |
 |---|---|---|
-| **[Scribl](https://scribl.nexatide.eu)** | Quaderno digitale per iPad potenziato dall'AI, pensato per gli studenti | Swift, SwiftUI, LLM |
-| **[Buildr](https://buildr.nexatide.eu)** | Gestionale con AI per artigiani e piccole imprese edili | Next.js, Supabase, LLM |
+| **[Nexa Team](https://github.com/Thomas5624/nexa-team)** | Dipendenti AI autonomi che lavorano sul tuo computer: ricerca, testi, analisi e codice | Agenti AI, Claude/ChatGPT/Gemini/Ollama, MCP, Telegram |
+| **[Scribl](https://github.com/Thomas5624/scribl-app)** | Quaderno digitale per iPad con un'AI che disegna sulla pagina, pensato per gli studenti | Swift, SwiftUI, SwiftData, LLM |
+| **[Buildr](https://github.com/Thomas5624/buildr-app)** | Gestionale con AI per imprese edili: cantieri, preventivi, SAL, fatture | PostgreSQL, Flutter, OpenRouter |
 | **[Nexatide](https://nexatide.eu)** | App iOS/Android, web app e API per clienti | Next.js, Swift, Kotlin, Python |
 
-> I repository dei prodotti sono privati: per demo o accesso al codice scrivimi.
+> Il codice dei prodotti è privato: ogni link porta a una pagina di presentazione. Per demo o accesso al codice, scrivimi.
 
 ## 🛠️ Stack
 
